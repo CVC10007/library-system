@@ -71,17 +71,6 @@ npm run dev:api
 npm run dev:web
 ```
 
-## บัญชีทดสอบ
-
-ข้อมูลตัวอย่างจาก `npm run seed` — ใช้สำหรับพัฒนาเท่านั้น ควรเปลี่ยนรหัสผ่านหรือลบก่อนใช้งานจริง
-
-| สิทธิ์ | อีเมล | รหัสผ่าน |
-| --- | --- | --- |
-| ผู้ดูแลระบบ | admin@library.local | admin1234 |
-| บรรณารักษ์ | librarian@library.local | librarian1234 |
-| ผู้ยืม | member@library.local | member1234 |
-| ผู้ยืม | somchai@library.local | member1234 |
-
 ## การตั้งค่า (`.env`)
 
 | ตัวแปร | ค่าเริ่มต้น | ความหมาย |
